@@ -3,7 +3,10 @@
 Installed ns3 on my laptop 
 ## week 2: 
 Studying about congestion control algorithms
-
+## week 3:
+Studying about congestion control algorithms
+## week 4:
+Studying the code for my assignment
 
 
 
