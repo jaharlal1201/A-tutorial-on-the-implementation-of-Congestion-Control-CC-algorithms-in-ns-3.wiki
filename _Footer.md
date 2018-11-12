@@ -17,7 +17,8 @@
 ## Week 7: 31/10/18- 05/11/18
 * Making the documentation.  
 * Shared the documentation with the course instructor
-
+## Week 7: 06/11/18- 12/11/18
+* Making the minor changes in the documentation advised by the course instructor.
 
 
 
